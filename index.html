@@ -90,6 +90,7 @@ background:linear-gradient(90deg,transparent 49.5%,rgba(255,82,71,.6) 49.5% 50.5
 .pill{display:inline-block;margin-bottom:12px;padding:.32em .6em;border-radius:.45em;background:var(--ink);border:1px solid var(--line);color:var(--lime);font-family:var(--display);font-stretch:condensed;font-weight:800;font-size:1rem;line-height:1;letter-spacing:.08em;text-transform:uppercase;font-variant-numeric:tabular-nums}
 .shot{display:block;width:100%;height:auto}.shot.phone{max-width:320px;margin:0 auto}.pair{display:flex;justify-content:center;align-items:flex-start;gap:14px}.pair .shot{width:48%;max-width:270px}
 .card.sportc{padding:0;overflow:hidden}.sportc img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;background:var(--panel2)}.sportb{padding:18px 20px 20px}
+@media(min-width:640px){.g3 .sportc:last-child{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center}.g3 .sportc:last-child img{height:100%;min-height:220px;max-height:280px;aspect-ratio:auto}}
 .card .pro{float:right;margin:0 0 6px 10px;padding:3px 8px;border-radius:999px;background:var(--lime);color:var(--ink);font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
 .split{display:grid;gap:30px;align-items:center}
 .split p:not(.kicker){color:var(--muted)}
@@ -132,7 +133,7 @@ details p{margin:0;padding:0 18px 18px;color:var(--muted)}
 .links{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 22px;margin:26px 0 0;font-weight:600}
 @media(min-width:640px){.g2,.g3,.g4{grid-template-columns:repeat(2,1fr)}.g3 .card:last-child{grid-column:1/-1}.legend{grid-template-columns:repeat(2,1fr)}th,td{padding:14px 18px}caption{padding:14px 18px 0}}
 @media(min-width:820px){.steps,.plans{grid-template-columns:repeat(3,1fr)}.split{grid-template-columns:1fr 1fr;gap:52px}section{padding:76px 0}}
-@media(min-width:920px){.hero{padding:72px 0 84px}.hero-grid{grid-template-columns:1.05fr .95fr;gap:52px}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}}
+@media(min-width:920px){.hero{padding:72px 0 84px}.hero-grid{grid-template-columns:1fr 1.15fr;gap:52px}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}}
 </style>
 </head>
 <body>
