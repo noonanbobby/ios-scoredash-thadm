@@ -67,25 +67,7 @@ h1 .hl{display:block;color:var(--lime)}
 .trust{display:flex;flex-wrap:wrap;gap:8px 20px;list-style:none;margin:24px 0 0;padding:0;font-size:.96rem;color:var(--muted)}
 .trust li::before{content:"";display:inline-block;width:8px;height:8px;margin-right:8px;border-radius:2px;background:var(--lime);transform:translateY(-1px)}
 .viewfinder{margin:0}
-.screen{position:relative;aspect-ratio:16/10;overflow:hidden;border:1px solid var(--line);border-radius:22px;box-shadow:0 30px 80px rgba(0,0,0,.55);
 background:linear-gradient(90deg,transparent 49.5%,rgba(255,82,71,.6) 49.5% 50.5%,transparent 50.5%),linear-gradient(90deg,transparent 27.5%,rgba(96,156,255,.5) 27.5% 28.5%,transparent 28.5%),linear-gradient(90deg,transparent 71.5%,rgba(96,156,255,.5) 71.5% 72.5%,transparent 72.5%),radial-gradient(120% 95% at 50% 115%,#2A3A5E 0,#18213A 50%,#0D1322 100%)}
-.screen::before{content:"";position:absolute;left:50%;top:60%;width:24%;aspect-ratio:1;border:2px solid rgba(96,156,255,.55);border-radius:50%;transform:translate(-50%,-50%)}
-.screen::after{content:"";position:absolute;left:61%;top:57%;width:2.4%;aspect-ratio:1;border-radius:50%;background:var(--text);box-shadow:0 0 0 6px rgba(215,255,63,.25)}
-.bug{position:absolute;left:4%;top:6%;display:flex;flex-direction:column;align-items:flex-start;gap:.35em;font-family:var(--display);font-stretch:condensed;font-weight:800;font-size:clamp(.8rem,3.3vw,1.2rem);line-height:1;letter-spacing:.05em;text-transform:uppercase;font-variant-numeric:tabular-nums;filter:drop-shadow(0 6px 14px rgba(0,0,0,.55))}
-.bug-row{display:flex;align-items:stretch;overflow:hidden;border:1px solid rgba(255,255,255,.16);border-radius:.5em}
-.bug-row>span{display:flex;align-items:center;gap:.4em;padding:.6em .65em;background:var(--ink);color:var(--text)}
-.bug .tm i{width:.32em;height:1.05em;border-radius:2px;background:var(--lime)}
-.bug .tm.away i{background:#fff}
-.bug .sc{justify-content:center;min-width:1.75em;padding:.3em .5em;background:var(--text);color:var(--ink);font-size:1.3em}
-.bug .sc.up{background:var(--lime)}
-.bug .ck{background:var(--panel2)}
-.bug .ck b{color:var(--lime)}
-.bug-pp{display:inline-flex;align-items:center;gap:.45em;padding:.38em .6em .38em .38em;border-radius:.5em;background:var(--amber);color:var(--ink)}
-.bug-pp b{padding:.22em .4em;border-radius:.32em;background:var(--ink);color:var(--amber)}
-.hud{position:absolute;left:4%;right:4%;bottom:6%;display:flex;align-items:center;justify-content:space-between;gap:10px;font-family:var(--display);font-stretch:condensed;font-weight:800;font-size:clamp(.72rem,2.9vw,1rem);letter-spacing:.08em;text-transform:uppercase}
-.hud .buf{display:inline-flex;align-items:center;gap:.5em;padding:.5em .7em;border-radius:999px;background:rgba(11,15,26,.82);color:var(--text)}
-.hud .buf i{width:.6em;height:.6em;border-radius:50%;background:var(--red);animation:pulse 1.6s ease-in-out infinite}
-.hud .tap{padding:.6em .9em;border-radius:999px;background:var(--lime);color:var(--ink)}
 .viewfinder figcaption,.note{margin-top:12px;font-size:.92rem;color:var(--muted)}
 .steps{display:grid;gap:14px;list-style:none;margin:0;padding:0;counter-reset:s}
 .steps li{counter-increment:s;padding:22px 20px;border:1px solid var(--line);border-radius:18px;background:var(--panel)}
@@ -106,23 +88,14 @@ background:linear-gradient(90deg,transparent 49.5%,rgba(255,82,71,.6) 49.5% 50.5
 .grid{display:grid;gap:14px}
 .card{padding:20px;border:1px solid var(--line);border-radius:18px;background:var(--panel)}
 .pill{display:inline-block;margin-bottom:12px;padding:.32em .6em;border-radius:.45em;background:var(--ink);border:1px solid var(--line);color:var(--lime);font-family:var(--display);font-stretch:condensed;font-weight:800;font-size:1rem;line-height:1;letter-spacing:.08em;text-transform:uppercase;font-variant-numeric:tabular-nums}
+.shot{display:block;width:100%;height:auto}.shot.phone{max-width:320px;margin:0 auto}.pair{display:flex;justify-content:center;align-items:flex-start;gap:14px}.pair .shot{width:48%;max-width:270px}
+.card.sportc{padding:0;overflow:hidden}.sportc img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;background:var(--panel2)}.sportb{padding:18px 20px 20px}
 .card .pro{float:right;margin:0 0 6px 10px;padding:3px 8px;border-radius:999px;background:var(--lime);color:var(--ink);font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
 .split{display:grid;gap:30px;align-items:center}
 .split p:not(.kicker){color:var(--muted)}
 .ticks{list-style:none;margin:16px 0 0;padding:0}
 .ticks li{position:relative;margin:0 0 10px;padding-left:28px}
 .ticks li::before{content:"";position:absolute;left:0;top:.5em;width:14px;height:8px;border-left:3px solid var(--lime);border-bottom:3px solid var(--lime);transform:rotate(-45deg) translateY(-3px)}
-.remote{display:grid;gap:10px;width:100%;max-width:310px;margin:0 auto;padding:20px 16px 24px;border:2px solid var(--line);border-radius:36px;background:#05070D;box-shadow:0 30px 80px rgba(0,0,0,.55);font-family:var(--display);font-stretch:condensed;font-weight:800;letter-spacing:.05em;text-transform:uppercase;text-align:center;line-height:1}
-.remote span{display:grid;place-items:center;min-height:62px;padding:8px;border-radius:16px;font-size:1.3rem}
-.remote .st{display:block;min-height:0;padding:2px 0 8px;font-size:.85rem;letter-spacing:.14em;color:var(--muted)}
-.remote .st b{color:var(--lime)}
-.remote .r1{min-height:104px;background:var(--lime);color:var(--ink);font-size:2.1rem}
-.remote .r2{border:1px solid var(--line);background:var(--panel2);color:var(--text)}
-.remote .r3{background:var(--text);color:var(--ink)}
-.frames{display:flex;align-items:flex-end;justify-content:center;gap:16px}
-.fr{display:grid;place-items:center;border:2px solid var(--line);border-radius:14px;background:radial-gradient(120% 95% at 50% 115%,#2A3A5E 0,#18213A 55%,#0D1322 100%);font-family:var(--display);font-stretch:condensed;font-weight:800;font-size:1.35rem;letter-spacing:.06em;color:var(--text)}
-.fr.wide{width:62%;max-width:320px;aspect-ratio:16/9}
-.fr.tall{width:23%;max-width:120px;aspect-ratio:9/16;border-color:var(--lime);color:var(--lime)}
 .strip{background:var(--lime);color:var(--ink)}
 .strip h2{font-size:clamp(1.9rem,6.5vw,2.8rem)}
 .strip p{max-width:46em;margin:14px 0 0;font-size:1.1rem}
@@ -186,14 +159,8 @@ details p{margin:0;padding:0 18px 18px;color:var(--muted)}
 <ul class="trust"><li>Free to start</li><li>No account</li><li>No ads</li><li>No uploads</li><li>iOS 17 or later</li></ul>
 </div>
 <figure class="viewfinder">
-<div class="screen">
-<div class="bug" role="img" aria-label="Sample scorebug: Home 2, Away 1. Second period, 12:34 on the clock. Power play, 5 on 4, 1:32 left.">
-<div class="bug-row"><span class="tm"><i></i>Home</span><span class="sc up">2</span><span class="sc">1</span><span class="tm away">Away<i></i></span><span class="ck"><b>2nd</b>12:34</span></div>
-<div class="bug-pp"><b>PP</b>5v4<span>1:32</span></div>
-</div>
-<div class="hud" aria-hidden="true"><span class="buf"><i></i>Buffer 30s</span><span class="tap">Tap after the play</span></div>
-</div>
-<figcaption>The animated scorebug is burned into every clip you save.</figcaption>
+<img class="shot" src="img/hero.webp" width="1280" height="660" alt="Clipside on an iPhone at a hockey rink: a TV-style scorebug in the corner, one Save Clip button and a goal-and-save button for each team." decoding="async" fetchpriority="high">
+<figcaption>Tap after the goal. The clip already holds the play, with the scorebug burned in.</figcaption>
 </figure>
 </div>
 </section>
@@ -201,7 +168,6 @@ details p{margin:0;padding:0 18px 18px;color:var(--muted)}
 <section id="how" aria-labelledby="how-h">
 <div class="wrap">
 <div class="sec-head">
-<p class="kicker">How it works</p>
 <h2 id="how-h">Three steps from tripod to highlight.</h2>
 <p>Other cameras make you guess when to press record. Clipside has already caught the play by the time you tap.</p>
 </div>
@@ -227,18 +193,17 @@ details p{margin:0;padding:0 18px 18px;color:var(--muted)}
 <section id="sports" aria-labelledby="sports-h">
 <div class="wrap">
 <div class="sec-head">
-<p class="kicker">Seven sports</p>
 <h2 id="sports-h">Real scorebugs. Real rules.</h2>
 <p>Each sport has its own broadcast-style scorebug and a rule engine that keeps score the way the game is played. Everything is editable mid-game, with Undo.</p>
 </div>
 <div class="grid g3">
-<div class="card"><span class="pill" aria-hidden="true">PP 5v4</span><h3>Ice hockey</h3><p>Periods and clock, penalty and power-play timers (2:00, 4:00, 5:00) with a live PP 5v4 pill, empty net and shots on goal. Minors expire on a power-play goal.</p></div>
-<div class="card"><span class="pill" aria-hidden="true">11-9-2</span><h3>Pickleball</h3><p>Side-out scoring with server 1 or 2, or rally scoring to 11, 15 or 21. Win by 2.</p></div>
-<div class="card"><span class="pill" aria-hidden="true">40-AD</span><h3>Padel and tennis</h3><p>Sets, games and points (0, 15, 30, 40, AD), padel Golden Point, the 6-6 tiebreak and the 10-point match super tiebreak.</p></div>
-<div class="card"><span class="pill" aria-hidden="true">Bonus</span><h3>Basketball</h3><p>Quarters or halves, game clock, +1, +2 and +3 buttons, team fouls with BONUS and timeouts.</p></div>
-<div class="card"><span class="pill" aria-hidden="true">24-23</span><h3>Volleyball</h3><p>Sets with rally scoring to 25 or 15, win by 2, and a serve indicator. No rotation setup needed.</p></div>
-<div class="card"><span class="pill" aria-hidden="true">45+2'</span><h3>Soccer</h3><p>Running clock with stoppage time, red cards and penalty shootouts.</p></div>
-<div class="card"><span class="pill" aria-hidden="true">Top 5</span><h3>Baseball and softball</h3><p>Innings top and bottom, outs, a base-runner diamond, balls and strikes.</p></div>
+<div class="card sportc"><img src="img/sport-hockey.webp" alt="Adult league hockey players celebrate a goal at a community rink." width="720" height="480" loading="lazy" decoding="async"><div class="sportb"><span class="pill" aria-hidden="true">PP 5v4</span><h3>Ice hockey</h3><p>Periods and clock, penalty and power-play timers (2:00, 4:00, 5:00) with a live PP 5v4 pill, empty net and shots on goal. Minors expire on a power-play goal.</p></div></div>
+<div class="card sportc"><img src="img/sport-pickleball.webp" alt="A doubles pickleball rally at the net on an outdoor court." width="720" height="480" loading="lazy" decoding="async"><div class="sportb"><span class="pill" aria-hidden="true">11-9-2</span><h3>Pickleball</h3><p>Side-out scoring with server 1 or 2, or rally scoring to 11, 15 or 21. Win by 2.</p></div></div>
+<div class="card sportc"><img src="img/sport-padel.webp" alt="A doubles padel rally on a glass-walled court at dusk." width="720" height="480" loading="lazy" decoding="async"><div class="sportb"><span class="pill" aria-hidden="true">40-AD</span><h3>Padel and tennis</h3><p>Sets, games and points (0, 15, 30, 40, AD), padel Golden Point, the 6-6 tiebreak and the 10-point match super tiebreak.</p></div></div>
+<div class="card sportc"><img src="img/sport-basketball.webp" alt="A five-on-five basketball game in a community gym." width="720" height="480" loading="lazy" decoding="async"><div class="sportb"><span class="pill" aria-hidden="true">Bonus</span><h3>Basketball</h3><p>Quarters or halves, game clock, +1, +2 and +3 buttons, team fouls with BONUS and timeouts.</p></div></div>
+<div class="card sportc"><img src="img/sport-volleyball.webp" alt="A volleyball player spikes against two blockers in a gym." width="720" height="480" loading="lazy" decoding="async"><div class="sportb"><span class="pill" aria-hidden="true">24-23</span><h3>Volleyball</h3><p>Sets with rally scoring to 25 or 15, win by 2, and a serve indicator. No rotation setup needed.</p></div></div>
+<div class="card sportc"><img src="img/sport-soccer.webp" alt="A soccer attack on a grass pitch in late-afternoon light." width="720" height="480" loading="lazy" decoding="async"><div class="sportb"><span class="pill" aria-hidden="true">45+2'</span><h3>Soccer</h3><p>Running clock with stoppage time, red cards and penalty shootouts.</p></div></div>
+<div class="card sportc"><img src="img/sport-baseball.webp" alt="A batter and catcher wait for the pitch on a baseball diamond." width="720" height="480" loading="lazy" decoding="async"><div class="sportb"><span class="pill" aria-hidden="true">Top 5</span><h3>Baseball and softball</h3><p>Innings top and bottom, outs, a base-runner diamond, balls and strikes.</p></div></div>
 </div>
 </div>
 </section>
@@ -246,7 +211,6 @@ details p{margin:0;padding:0 18px 18px;color:var(--muted)}
 <section id="hands-free" aria-labelledby="hf-h">
 <div class="wrap">
 <div class="sec-head">
-<p class="kicker">Hands-free triggers</p>
 <h2 id="hf-h">Save the clip without touching the camera.</h2>
 <p>Four ways to trigger a save from the bench, the stands or the court. None of them needs a server.</p>
 </div>
@@ -262,7 +226,6 @@ details p{margin:0;padding:0 18px 18px;color:var(--muted)}
 <section id="remote" aria-labelledby="remote-h">
 <div class="wrap split">
 <div>
-<p class="kicker">Pocket Remote</p>
 <h2 id="remote-h">Your second iPhone runs the scoreboard.</h2>
 <p>Leave the camera phone on the glass and keep the remote in your hand. Two iPhones running Clipside pair over peer-to-peer Wi-Fi and Bluetooth. No internet needed.</p>
 <ul class="ticks">
@@ -272,21 +235,14 @@ details p{margin:0;padding:0 18px 18px;color:var(--muted)}
 <li>Works where the rink has no signal</li>
 </ul>
 </div>
-<div class="remote" aria-hidden="true">
-<span class="st"><b>&#9679;</b> Paired</span>
-<span class="r1">Goal + Save Clip</span>
-<span class="r2">+1 Score</span>
-<span class="r2">Save Last 20s</span>
-<span class="r3">Start / Stop Clock</span>
-</div>
+<img class="shot phone" src="img/remote.webp" width="640" height="1208" alt="The Pocket Remote on a second iPhone: the live score, a goal-and-save button for each team and one large Save button." loading="lazy" decoding="async">
 </div>
 </section>
 
 <section id="recap" aria-labelledby="recap-h">
 <div class="wrap split">
-<div class="frames" aria-hidden="true"><span class="fr wide">16:9</span><span class="fr tall">9:16</span></div>
+<div class="pair"><img class="shot" src="img/binder.webp" width="540" height="1003" alt="The Match Binder: one game with its final score and every saved clip." loading="lazy" decoding="async"><img class="shot" src="img/reel.webp" width="540" height="1003" alt="The recap reel builder: clips in order, slow motion on scoring plays, a final-score end card and a 16:9 or 9:16 format." loading="lazy" decoding="async"></div>
 <div>
-<p class="kicker">Recap reels and 9:16 export</p>
 <h2 id="recap-h">The whole game, cut for you.</h2>
 <p>Every clip lands in the Match Binder under today’s match, with both teams and the final score. One tap turns the match into a highlight reel.</p>
 <ul class="ticks">
@@ -303,7 +259,6 @@ details p{margin:0;padding:0 18px 18px;color:var(--muted)}
 <section id="sideline" aria-labelledby="side-h">
 <div class="wrap">
 <div class="sec-head">
-<p class="kicker">Built for the sideline</p>
 <h2 id="side-h">Rinks, fences and four-hour tournaments.</h2>
 </div>
 <div class="grid g4">
@@ -326,7 +281,6 @@ details p{margin:0;padding:0 18px 18px;color:var(--muted)}
 <section id="pricing" aria-labelledby="price-h">
 <div class="wrap">
 <div class="sec-head">
-<p class="kicker">Free vs Pro</p>
 <h2 id="price-h">Free to start. Pro when the season gets serious.</h2>
 <p>Every scorebug is free. Clipside Pro removes the limits and unlocks the hands-free and sharing tools.</p>
 </div>
@@ -360,7 +314,6 @@ details p{margin:0;padding:0 18px 18px;color:var(--muted)}
 <section id="faq" aria-labelledby="faq-h">
 <div class="wrap">
 <div class="sec-head">
-<p class="kicker">FAQ</p>
 <h2 id="faq-h">Quick answers.</h2>
 </div>
 <div class="faq">
@@ -388,7 +341,7 @@ details p{margin:0;padding:0 18px 18px;color:var(--muted)}
 </main>
 <footer class="foot">
 <div class="wrap">
-<p>&copy; 2026 <a href="https://tandemappdev.com/">Tandem App Development</a></p>
+<p>&copy; 2026 <a href="https://tandemappdev.com/">Tandem App Development</a>. Game photos are illustrative.</p>
 <nav aria-label="Footer"><a href="index.html">Home</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="support.html">Support</a></nav>
 </div>
 </footer>
